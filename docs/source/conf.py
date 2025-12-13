@@ -6,6 +6,10 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
+import os
+import sys
+sys.path.insert(0, os.path.abspath('../../'))
+
 project = 'src_swot_regional'
 copyright = '2025, Jaison Kurian'
 author = 'Jaison Kurian'
@@ -13,7 +17,10 @@ author = 'Jaison Kurian'
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
-extensions = []
+extensions = [
+    'sphinx.ext.autodoc',   # core autodoc extension
+    'sphinx.ext.napoleon',  # support Google/Numpy style docstrings
+]
 
 templates_path = ['_templates']
 exclude_patterns = []
